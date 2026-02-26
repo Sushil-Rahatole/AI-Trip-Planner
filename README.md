@@ -39,9 +39,6 @@ Planning trips is often time-consuming and expensive, especially for students wi
 
 **AI Travel Planner for Students** solves this by combining **Generative AI**, **NLP models**, and **interactive maps** into a single, free-to-run web application. It generates personalized itineraries tailored to the student's exact budget, travel style, and group size — all within seconds.
 
-> Built as part of the Summer Internship Project — Academic Year 2025-26
-> Smt. Kashibai Navale College of Engineering, Department of Computer Engineering
-
 ---
 
 ## ✨ Features
